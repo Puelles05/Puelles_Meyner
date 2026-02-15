@@ -1,0 +1,72 @@
+﻿@model IEnumerable<Puelles_Meyner_T2.Models.Pedido>
+
+@{
+    ViewBag.Title = "Consulta";
+}
+
+<h2>Consulta de Pedidos por Año</h2>
+
+<form method="get">
+    Año: <input type="number" name="anio" maxlength="4" required />
+    <button type="submit">Consultar</button>
+</form>
+
+@if (Model != null && Model.Any())
+{
+    <table class="table">
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.fechaPedido)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.apellidos)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.nombres)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.direccion)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ciudadDestino)
+            </th>
+            <th></th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.fechaPedido)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.apellidos)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.nombres)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.direccion)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ciudadDestino)
+                </td>
+            </tr>
+        }
+
+    </table>
+}
+
+else if (Request["anio"] != null)
+{
+    <p style="color:red; font-weight:700;"> No existen pedidos para el año ingresado.</p>
+}
+
+<form method="get" style="display:inline-block;">
+    <button type="submit" class="btn btn-secondary">Mostrar Todos</button>
+</form>
+
+<hr />
+<p>
+    @Html.ActionLink("Ir a pregunta 1", "Index", "Trabajador")
+</p>

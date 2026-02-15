@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Models\\Trabajador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Models\\Trabajador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Views\\Trabajador\\Eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Views\\Trabajador\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Views\\Trabajador\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Agregar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Views\\Trabajador\\Agregar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Views\\Trabajador\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Pedido\\Consulta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Views\\Pedido\\Consulta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Controllers\\PedidoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Controllers\\PedidoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Controllers\\TrabajadorController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Controllers\\TrabajadorController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Models\\excepciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Models\\excepciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Models\\Pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Models\\Pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Puelles_Meyner_T2\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Trabajador.cs",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Models\\Trabajador.cs",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Models\\Trabajador.cs",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Models\\Trabajador.cs",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Models\\Trabajador.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAD4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T17:46:41.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Consulta.cshtml",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Pedido\\Consulta.cshtml",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Views\\Pedido\\Consulta.cshtml",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Pedido\\Consulta.cshtml",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Views\\Pedido\\Consulta.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T18:10:18.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Index.cshtml",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Views\\Trabajador\\Index.cshtml",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Index.cshtml",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Views\\Trabajador\\Index.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T17:59:09.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Views\\Trabajador\\Eliminar.cshtml",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Eliminar.cshtml",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Views\\Trabajador\\Eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T02:09:17.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Agregar.cshtml",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Agregar.cshtml",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Views\\Trabajador\\Agregar.cshtml",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Agregar.cshtml",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Views\\Trabajador\\Agregar.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T23:25:06.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Details.cshtml",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Views\\Trabajador\\Details.cshtml",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Details.cshtml",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Views\\Trabajador\\Details.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T02:08:40.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Views\\Trabajador\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\Trabajador\\Edit.cshtml",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Views\\Trabajador\\Edit.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T02:07:31.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T03:59:09.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Controllers\\PedidoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T18:08:20.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrabajadorController.cs",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Controllers\\TrabajadorController.cs",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Controllers\\TrabajadorController.cs",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Controllers\\TrabajadorController.cs",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Controllers\\TrabajadorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T17:48:14.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Models\\Pedido.cs",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T18:08:05.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "excepciones.cs",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Models\\excepciones.cs",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Models\\excepciones.cs",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Models\\excepciones.cs",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Models\\excepciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T00:28:44.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T23:43:33.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Web.config",
+              "RelativeDocumentMoniker": "Puelles_Meyner_T2\\Web.config",
+              "ToolTip": "C:\\Users\\CALDAS\\source\\repos\\Puelles_Meyner_T2\\Puelles_Meyner_T2\\Web.config",
+              "RelativeToolTip": "Puelles_Meyner_T2\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-14T18:00:51.183Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

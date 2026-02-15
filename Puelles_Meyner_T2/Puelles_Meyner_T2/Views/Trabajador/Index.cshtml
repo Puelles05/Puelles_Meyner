@@ -1,0 +1,79 @@
+﻿@model IEnumerable<Puelles_Meyner_T2.Models.Trabajador>
+
+@{
+    ViewBag.Title = "Vista";
+}
+
+<h2>Lista de Trabajadores</h2>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div id="mensaje" class="alert alert-success">
+        @TempData["Mensaje"]
+    </div>
+
+    <script>
+        setTimeout(function () {
+            document.getElementById("mensaje").style.display = "none";
+        }, 5000);
+    </script>
+}
+
+
+<p>
+    @Html.ActionLink("Añadir Nuevo Trabajador", "Agregar")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.dni)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.nombres)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.apellidos)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.cargo)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.sueldo)
+        </th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.dni)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.nombres)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.apellidos)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.cargo)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.sueldo)
+            </td>
+            <td>
+                @Html.ActionLink("Editar", "Edit", new { dni = item.dni }) |
+                @Html.ActionLink("Detalles", "Details", new { dni = item.dni }) |
+                @Html.ActionLink("Eliminar", "Eliminar", new { dni = item.dni })
+            </td>
+        </tr>
+    }
+
+</table>
+@Html.ActionLink("Guardar JSON", "Serializar", null, new { @class = "btn btn-success" })
+@Html.ActionLink("Cargar JSON", "Deserializar", null, new { @class = "btn btn-primary" })
+
+<hr />
+<p>
+    @Html.ActionLink("Ir a pregunta 2", "Consulta", "Pedido")
+</p>

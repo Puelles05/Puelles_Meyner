@@ -1,0 +1,16 @@
+[
+  {
+    "Dni": "60249245",
+    "Nombres": "Meyner",
+    "Apellidos": "Puelles",
+    "Cargo": "Secretaria",
+    "Sueldo": 20.0
+  },
+  {
+    "Dni": "60249246",
+    "Nombres": "Meyner",
+    "Apellidos": "Puelles",
+    "Cargo": "Secretaria",
+    "Sueldo": 40.0
+  }
+]
